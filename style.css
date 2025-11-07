@@ -1,0 +1,140 @@
+/* Importing a clean, modern font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f0f9ff;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  background: #00aaff;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Navbar */
+.navbar {
+  background: #e0f7ff;
+  text-align: center;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: background 0.3s;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #0077b6;
+  font-weight: 500;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.navbar a:hover {
+  color: #005f87;
+  border-bottom: 2px solid #00aaff;
+}
+
+/* Article */
+article {
+  text-align: center;
+  padding: 2rem;
+  background: skyblue;
+  margin: 2rem auto;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Table Section */
+#Exp table {
+  width: 80%;
+  margin: 2rem auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#Exp th, #Exp td {
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+#Exp th {
+  background: #00aaff;
+  color: white;
+}
+
+/* Education & Interest Sections */
+section {
+  width: 80%;
+  margin: 2rem auto;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+section h2 {
+  color: #0077b6;
+  margin-bottom: 1rem;
+}
+
+/* Skills */
+#Ski li {
+  list-style: circle;
+  margin-left: 2rem;
+  color: #333;
+}
+
+/* Contact */
+#Con a {
+  color: #0077b6;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+#Con a:hover {
+  color: #005f87;
+}
+
+/* Footer */
+.footer {
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+/* Scroll Effect Navbar */
+.navbar.scrolled {
+  background: #00aaff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
